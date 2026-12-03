@@ -88,6 +88,7 @@ section.alt { background: var(--alt-bg); }
 .video figcaption span { color: var(--muted); font-size: .82rem; }
 
 .lead { font-size: 1.12rem; }
+.intro p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1.4rem; }
 .btn-solid, .btn-ghost {
   display: inline-flex; align-items: center; gap: 8px;
