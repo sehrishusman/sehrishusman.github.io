@@ -34,6 +34,8 @@ const MENU = [
         <li><a href="https://www.linkedin.com/in/sehrish-usman/" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin"></i></a></li>
         <li><a href="https://x.com/seharkhanus" target="_blank" rel="noopener" title="X"><i class="fab fa-x-twitter"></i></a></li>
         <li><a href="https://orcid.org/0009-0004-9026-4364" target="_blank" rel="noopener" title="ORCID"><i class="fab fa-orcid"></i></a></li>
+        <li><a href="https://scholar.google.com/citations?user=ojelw2IAAAAJ&amp;hl=en" target="_blank" rel="noopener" title="Google Scholar"><i class="ai ai-google-scholar"></i></a></li>
+        <li><a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3226426" target="_blank" rel="noopener" title="SSRN"><i class="ai ai-ssrn"></i></a></li>
       </ul>
       <p>© ${new Date().getFullYear()} Sehrish Usman · University of Mannheim</p>
     </footer>`);
