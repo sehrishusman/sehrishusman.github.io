@@ -191,6 +191,7 @@ section.alt { background: var(--alt-bg); }
 .media-list li:last-child { border-bottom: 0; }
 .media-list a { display: block; line-height: 1.45; }
 .media-list span { color: var(--muted); font-size: .88rem; }
+.media-list span.mt { display: block; color: var(--text); font-size: 1rem; line-height: 1.45; }
 .lang { font-size: .68rem; font-weight: 700; border: 1px solid #ccc; color: #888; border-radius: 3px; padding: 0 5px; margin-left: 6px; vertical-align: 1px; }
 
 /* ---------- Contact ---------- */
