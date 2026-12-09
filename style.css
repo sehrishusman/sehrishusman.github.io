@@ -222,3 +222,16 @@ footer p { margin: .6rem 0 0; }
   .news li { grid-template-columns: 1fr; gap: 2px; }
 }
 .logo-note { color: var(--muted); font-size: .78rem; margin: 2rem 0 0; }
+
+/* Featured research: summaries, key numbers and figures */
+.pub-summary { margin: .6rem 0 .8rem; text-align: justify; }
+.keyfigs { display: flex; flex-wrap: wrap; gap: 12px; list-style: none; padding: 0; margin: 0 0 1rem; }
+.keyfigs li { flex: 1 1 150px; background: var(--primary-soft); border-radius: 8px; padding: 10px 14px; }
+.keyfigs strong { display: block; font-family: Montserrat, sans-serif; font-size: 1.35rem; color: var(--primary-dark); }
+.keyfigs span { font-size: .86rem; color: var(--muted); }
+.fig-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 0 0 1rem; }
+.fig { margin: 0 0 1rem; }
+.fig img, .fig svg { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 6px; background: #fff; }
+.fig-map svg { aspect-ratio: 640 / 600; }
+.fig figcaption { font-size: .84rem; color: var(--muted); margin-top: 6px; line-height: 1.4; }
+@media (max-width: 860px) { .fig-grid { grid-template-columns: 1fr; } }
