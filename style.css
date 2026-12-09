@@ -235,3 +235,12 @@ footer p { margin: .6rem 0 0; }
 .fig-map svg { aspect-ratio: 640 / 600; }
 .fig figcaption { font-size: .84rem; color: var(--muted); margin-top: 6px; line-height: 1.4; }
 @media (max-width: 860px) { .fig-grid { grid-template-columns: 1fr; } }
+
+/* Home: citation highlight and "As featured in" strip */
+.cited { background: var(--primary-soft); border-left: 4px solid var(--primary); border-radius: 6px; padding: 10px 14px; margin: 1rem 0; }
+.cited i { color: var(--primary); margin-right: 8px; }
+.featured-in { margin: 1.2rem 0 1.6rem; padding: 14px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.featured-label { display: block; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+.outlets-small { margin: 0 0 8px; gap: 12px 18px; }
+.outlets-small img { height: 18px; max-width: 120px; }
+.featured-in .more { font-size: .88rem; }
